@@ -6,8 +6,8 @@ Pure Python: standard-library WSGI app + SQLite. No Flask, no JavaScript, no ext
 (`gunicorn` is only used as the production web server when deploying).
 
 ## Run locally
-    python app.py                      # then open http://localhost:8000
-    python -m unittest -v test_app     # 38 automated checks of the rules in the brief
+    python3 app.py                      # then open http://localhost:8000
+    python3 -m unittest -v test_app     # 38 automated checks of the rules in the brief
 
 ## Deploy (public link, no sign-in)
 **PythonAnywhere (free, keeps the database file permanently - recommended)**
